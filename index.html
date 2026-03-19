@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X Clone - أداة التصميم</title>
+    <head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script src="script.js"></script>
+</body>
+
+
+    <div class="app-container">
+        <nav class="sidebar">
+            <div class="logo">𝕏</div>
+            <button onclick="showPage('home')">🏠 الرئيسية</button>
+            <button onclick="showPage('profile')">👤 الملف الشخصي</button>
+            <button class="tweet-main-btn" onclick="showPage('home')">تغريد</button>
+        </nav>
+
+        <main id="home-page" class="page">
+            <header><h3>الرئيسية</h3></header>
+            <div class="post-box">
+                <img src="avatar.png" id="user-avatar-mini" class="avatar-small">
+                <textarea id="post-input" placeholder="ماذا يحدث؟"></textarea>
+                <input type="file" id="post-image" accept="image/*" style="display:none">
+                <label for="post-image" class="image-icon">🖼️</label>
+                <button onclick="addPost()">نشر</button>
+            </div>
+            <div id="feed"></div>
+        </main>
+
+        <main id="profile-page" class="page" style="display:none">
+            <header><h3>تعديل الملف الشخصي</h3></header>
+            <div class="edit-profile">
+                <div class="profile-header-img"></div>
+                <div class="inputs-group">
+                    <label>الاسم:</label>
+                    <input type="text" id="edit-name" value="بتر">
+                    <label>اليوزر (@):</label>
+                    <input type="text" id="edit-username" value="rare_heart">
+                    <label>البايو:</label>
